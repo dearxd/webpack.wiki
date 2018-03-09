@@ -1,0 +1,35 @@
+## 安装步骤
+全局安装 webpack 
+ * sudo npm install -g webpack@v3.10.0  }
+或者项目目录下安装 webpack  
+ * npm install --save-dev webpack@v3.10.0  }
+
+npm run server 报错的时候重新执行下面两行命令 
+ npm install --save-dev webpack-dev-server@3.1.0 
+
+ npm install webpack@next webpack-cli --save-dev 
+
+
+
+
+
+
+// import  React from 'react';
+// import {render} from 'react-dom';
+// import Greeter from './Greeter';
+
+// render(<Greeter/>,document.getElementById('root'));
+
+/*import React,{Component} from 'react'
+import config from './config.json'
+
+class Greeter extends Component{
+  render(){
+    render(
+      <div>
+        {config.greetText}
+      </div>
+    )
+  }
+}*/
+
